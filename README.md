@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.27.0` (2026-10-17)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-11-30
 - **Assets in release**: 30
 
 ## Popularity
 
-- **Stars**: 60,993 · **Forks**: 2,911 · **Open issues**: 2,744 · **Contributors**: 670
+- **Stars**: 61,029 · **Forks**: 2,901 · **Open issues**: 2,744 · **Contributors**: 670
 
 ## Totals (cumulative)
 
-- **Releases**: 142 · **Merged PRs**: 3311 · **Open PRs**: 263 · **Closed issues**: 1940 · **Open issues**: 804 · **Commits**: 4536
+- **Releases**: 142 · **Merged PRs**: 3313 · **Open PRs**: 265 · **Closed issues**: 1940 · **Open issues**: 804 · **Commits**: 4539
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 27 | 20 | 3 | 8 | 0 |
-| last60d | 2026-09-30 | 1 | 65 | 37 | 6 | 16 | 0 |
-| 90d | 2026-08-31 | 1 | 87 | 48 | 10 | 22 | 0 |
-| last180d | 2026-06-02 | 2 | 160 | 73 | 29 | 40 | 0 |
-| 360d | 2025-12-04 | 5 | 290 | 112 | 74 | 82 | 0 |
-| last720d | 2024-12-09 | 10 | 548 | 149 | 196 | 233 | 960 |
+| 30d | 2026-10-31 | 0 | 29 | 23 | 3 | 8 | 57 |
+| last60d | 2026-10-01 | 1 | 67 | 40 | 6 | 16 | 114 |
+| 90d | 2026-09-01 | 1 | 89 | 51 | 9 | 22 | 146 |
+| last180d | 2026-06-03 | 2 | 162 | 75 | 29 | 40 | 250 |
+| 360d | 2025-12-05 | 5 | 292 | 114 | 73 | 81 | 505 |
+| last720d | 2024-12-10 | 10 | 550 | 151 | 196 | 233 | 961 |
 
 ## Release assets
 
@@ -109,4 +109,4 @@ Install metadata for starship lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:27:47Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:44:14Z._
