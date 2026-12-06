@@ -14,11 +14,11 @@ x install starship
 
 ## Code insight
 
-Total: **52,696** lines of code across **286** files in the top 5 languages.
+Total: **52,789** lines of code across **286** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 46,558 | 1,137 | 6,359 | 258 |
+| Rust | 46,651 | 1,137 | 6,343 | 258 |
 | Json | 2,589 | 0 | 0 | 3 |
 | Toml | 2,194 | 33 | 555 | 16 |
 | Sh | 644 | 82 | 129 | 5 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.27.0` (2026-10-17)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-06
 - **Assets in release**: 30
 
 ## Popularity
 
-- **Stars**: 61,181 · **Forks**: 2,900 · **Open issues**: 2,746 · **Contributors**: 670
+- **Stars**: 61,214 · **Forks**: 2,903 · **Open issues**: 2,746 · **Contributors**: 674
 
 ## Totals (cumulative)
 
-- **Releases**: 142 · **Merged PRs**: 3315 · **Open PRs**: 269 · **Closed issues**: 1941 · **Open issues**: 805 · **Commits**: 4542
+- **Releases**: 142 · **Merged PRs**: 3319 · **Open PRs**: 265 · **Closed issues**: 1945 · **Open issues**: 801 · **Commits**: 4547
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 28 | 27 | 3 | 9 | 60 |
-| last60d | 2026-10-06 | 1 | 65 | 43 | 6 | 17 | 117 |
-| 90d | 2026-09-06 | 1 | 87 | 56 | 9 | 24 | 149 |
-| last180d | 2026-06-08 | 2 | 157 | 80 | 27 | 41 | 253 |
-| 360d | 2025-12-10 | 5 | 294 | 117 | 74 | 82 | 508 |
-| last720d | 2024-12-15 | 10 | 551 | 155 | 193 | 234 | 959 |
+| 30d | 2026-11-06 | 0 | 30 | 25 | 4 | 5 | 0 |
+| last60d | 2026-10-07 | 1 | 67 | 39 | 8 | 12 | 0 |
+| 90d | 2026-09-07 | 1 | 89 | 53 | 12 | 21 | 0 |
+| last180d | 2026-06-09 | 2 | 161 | 75 | 30 | 38 | 0 |
+| 360d | 2025-12-11 | 5 | 298 | 112 | 77 | 79 | 0 |
+| last720d | 2024-12-16 | 10 | 554 | 151 | 196 | 231 | 964 |
 
 ## Release assets
 
@@ -100,23 +100,6 @@ Lowest-scoring checks:
 | [starship-x86_64-unknown-linux-musl.tar.gz](https://github.com/starship/starship/releases/download/v1.27.0/starship-x86_64-unknown-linux-musl.tar.gz) | 5.0 MiB | `native/linux/x64/musl` |
 | [starship-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/starship/starship/releases/download/v1.27.0/starship-x86_64-unknown-linux-musl.tar.gz.sha256) | 65 B | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **174** distros on [repology.org](https://repology.org/project/starship). **68** are ✅ on the latest upstream release, **90** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.27.0` | ✅ latest |
-| Debian 14 | `1.27.0` | ✅ latest |
-| Debian 13 | `1.22.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.22.1` | ⚠️ outdated |
-| Arch | `1.27.0` | ✅ latest |
-| Homebrew | `1.27.0` | ✅ latest |
-| Nix unstable | `1.27.0` | ✅ latest |
-| Void | `1.27.0` | ✅ latest |
-| Alpine edge | `1.27.0` | ✅ latest |
-| openSUSE Tumbleweed | `1.27.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for starship lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `starship` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -126,4 +109,4 @@ Install metadata for starship lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:39:54Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:56:32Z._
