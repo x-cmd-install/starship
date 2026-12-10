@@ -14,13 +14,13 @@ x install starship
 
 ## Code insight
 
-Total: **55,339** lines of code across **289** files in the top 5 languages.
+Total: **55,344** lines of code across **289** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Rust | 49,187 | 1,160 | 6,484 | 261 |
-| Json | 2,589 | 0 | 0 | 3 |
-| Toml | 2,206 | 33 | 559 | 16 |
+| Json | 2,585 | 0 | 0 | 2 |
+| Toml | 2,215 | 33 | 559 | 17 |
 | Sh | 644 | 82 | 129 | 5 |
 | PowerShell | 273 | 56 | 52 | 4 |
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 61,277 · **Forks**: 2,864 · **Open issues**: 2,747 · **Contributors**: 678
+- **Stars**: 61,282 · **Forks**: 2,867 · **Open issues**: 2,748 · **Contributors**: 678
 
 ## Totals (cumulative)
 
-- **Releases**: 143 · **Merged PRs**: 3328 · **Open PRs**: 264 · **Closed issues**: 1955 · **Open issues**: 792 · **Commits**: 4559
+- **Releases**: 143 · **Merged PRs**: 3336 · **Open PRs**: 271 · **Closed issues**: 1955 · **Open issues**: 793 · **Commits**: 4563
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 31 | 27 | 5 | 3 | 65 |
-| last60d | 2026-10-10 | 2 | 75 | 39 | 10 | 11 | 121 |
-| 90d | 2026-09-10 | 2 | 95 | 52 | 13 | 20 | 159 |
-| last180d | 2026-06-12 | 3 | 169 | 73 | 33 | 36 | 266 |
-| 360d | 2025-12-14 | 6 | 304 | 111 | 82 | 75 | 517 |
-| last720d | 2024-12-19 | 11 | 562 | 150 | 201 | 225 | 972 |
+| 30d | 2026-11-10 | 1 | 38 | 33 | 5 | 4 | 69 |
+| last60d | 2026-10-11 | 2 | 81 | 46 | 10 | 12 | 125 |
+| 90d | 2026-09-11 | 2 | 103 | 59 | 13 | 20 | 163 |
+| last180d | 2026-06-13 | 3 | 177 | 80 | 33 | 37 | 270 |
+| 360d | 2025-12-15 | 6 | 311 | 118 | 82 | 76 | 521 |
+| last720d | 2024-12-20 | 11 | 568 | 157 | 201 | 225 | 975 |
 
 ## Release assets
 
@@ -113,4 +113,4 @@ Install metadata for starship lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:35:54Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:54:26Z._
