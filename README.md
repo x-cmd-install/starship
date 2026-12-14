@@ -26,13 +26,13 @@ Total: **56,024** lines of code across **290** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.7 / 10**
+Overall score: **6.7 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (4/10) — Found 10/25 approved changesets -- score normalized to 4
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Code-Review** (2/10) — Found 7/28 approved changesets -- score normalized to 2
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.28.0` (2026-12-06)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-14
 - **Assets in release**: 34
 
 ## Popularity
 
-- **Stars**: 61,231 · **Forks**: 2,872 · **Open issues**: 2,748 · **Contributors**: 679
+- **Stars**: 61,254 · **Forks**: 2,874 · **Open issues**: 2,750 · **Contributors**: 679
 
 ## Totals (cumulative)
 
-- **Releases**: 143 · **Merged PRs**: 3346 · **Open PRs**: 269 · **Closed issues**: 1956 · **Open issues**: 792 · **Commits**: 4572
+- **Releases**: 143 · **Merged PRs**: 3347 · **Open PRs**: 277 · **Closed issues**: 1957 · **Open issues**: 793 · **Commits**: 4573
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 44 | 33 | 5 | 5 | 66 |
-| last60d | 2026-10-14 | 2 | 82 | 47 | 10 | 13 | 114 |
-| 90d | 2026-09-14 | 2 | 109 | 59 | 13 | 20 | 163 |
-| last180d | 2026-06-16 | 3 | 184 | 79 | 33 | 38 | 271 |
-| 360d | 2025-12-18 | 6 | 319 | 118 | 81 | 75 | 522 |
-| last720d | 2024-12-23 | 11 | 576 | 156 | 201 | 224 | 980 |
+| 30d | 2026-11-14 | 1 | 40 | 41 | 4 | 7 | 67 |
+| last60d | 2026-10-15 | 2 | 83 | 54 | 10 | 14 | 115 |
+| 90d | 2026-09-15 | 2 | 109 | 67 | 12 | 22 | 164 |
+| last180d | 2026-06-17 | 3 | 185 | 87 | 33 | 40 | 272 |
+| 360d | 2025-12-19 | 6 | 320 | 126 | 81 | 77 | 523 |
+| last720d | 2024-12-24 | 11 | 577 | 164 | 202 | 225 | 980 |
 
 ## Release assets
 
@@ -113,4 +113,4 @@ Install metadata for starship lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T15:02:04Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T16:32:01Z._

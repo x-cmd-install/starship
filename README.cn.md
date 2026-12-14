@@ -26,13 +26,13 @@ x install starship
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.7 / 10**
+总评分: **6.7 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (4/10) — Found 10/25 approved changesets -- score normalized to 4
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Code-Review** (2/10) — Found 7/28 approved changesets -- score normalized to 2
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## 源代码
 
@@ -43,27 +43,27 @@ x install starship
 ## 发布
 
 - **最新版本**: `v1.28.0` (2026-12-06)
-- **最近提交**: 2026-12-13
+- **最近提交**: 2026-12-14
 - **Release 含资产**: 34 个
 
 ## 流行度
 
-- **Star**: 61,231 · **Fork**: 2,872 · **开放 issue**: 2,748 · **贡献者**: 679
+- **Star**: 61,254 · **Fork**: 2,874 · **开放 issue**: 2,750 · **贡献者**: 679
 
 ## 累计统计
 
-- **发布数**: 143 · **已合并 PR**: 3346 · **开放 PR**: 269 · **已关闭 issue**: 1956 · **开放 issue**: 792 · **提交数**: 4572
+- **发布数**: 143 · **已合并 PR**: 3347 · **开放 PR**: 277 · **已关闭 issue**: 1957 · **开放 issue**: 793 · **提交数**: 4573
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 44 | 33 | 5 | 5 | 66 |
-| last60d | 2026-10-14 | 2 | 82 | 47 | 10 | 13 | 114 |
-| 90d | 2026-09-14 | 2 | 109 | 59 | 13 | 20 | 163 |
-| last180d | 2026-06-16 | 3 | 184 | 79 | 33 | 38 | 271 |
-| 360d | 2025-12-18 | 6 | 319 | 118 | 81 | 75 | 522 |
-| last720d | 2024-12-23 | 11 | 576 | 156 | 201 | 224 | 980 |
+| 30d | 2026-11-14 | 1 | 40 | 41 | 4 | 7 | 67 |
+| last60d | 2026-10-15 | 2 | 83 | 54 | 10 | 14 | 115 |
+| 90d | 2026-09-15 | 2 | 109 | 67 | 12 | 22 | 164 |
+| last180d | 2026-06-17 | 3 | 185 | 87 | 33 | 40 | 272 |
+| 360d | 2025-12-19 | 6 | 320 | 126 | 81 | 77 | 523 |
+| last720d | 2024-12-24 | 11 | 577 | 164 | 202 | 225 | 980 |
 
 ## Release 资产
 
@@ -113,4 +113,4 @@ starship 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T15:02:05Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T16:32:02Z._
