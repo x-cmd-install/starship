@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 61,254 · **Forks**: 2,874 · **Open issues**: 2,750 · **Contributors**: 679
+- **Stars**: 61,179 · **Forks**: 2,879 · **Open issues**: 2,751 · **Contributors**: 679
 
 ## Totals (cumulative)
 
-- **Releases**: 143 · **Merged PRs**: 3347 · **Open PRs**: 277 · **Closed issues**: 1957 · **Open issues**: 793 · **Commits**: 4573
+- **Releases**: 143 · **Merged PRs**: 3348 · **Open PRs**: 276 · **Closed issues**: 1958 · **Open issues**: 793 · **Commits**: 4574
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 40 | 41 | 4 | 7 | 67 |
-| last60d | 2026-10-15 | 2 | 83 | 54 | 10 | 14 | 115 |
-| 90d | 2026-09-15 | 2 | 109 | 67 | 12 | 22 | 164 |
-| last180d | 2026-06-17 | 3 | 185 | 87 | 33 | 40 | 272 |
-| 360d | 2025-12-19 | 6 | 320 | 126 | 81 | 77 | 523 |
-| last720d | 2024-12-24 | 11 | 577 | 164 | 202 | 225 | 980 |
+| 30d | 2026-11-15 | 1 | 41 | 40 | 5 | 6 | 68 |
+| last60d | 2026-10-16 | 2 | 83 | 52 | 11 | 13 | 116 |
+| 90d | 2026-09-16 | 2 | 110 | 66 | 13 | 20 | 165 |
+| last180d | 2026-06-18 | 3 | 186 | 86 | 34 | 39 | 273 |
+| 360d | 2025-12-20 | 6 | 321 | 125 | 82 | 77 | 524 |
+| last720d | 2024-12-25 | 11 | 578 | 163 | 203 | 225 | 981 |
 
 ## Release assets
 
@@ -113,4 +113,4 @@ Install metadata for starship lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:32:01Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:03:41Z._
