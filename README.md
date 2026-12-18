@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.28.0` (2026-12-06)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-17
 - **Assets in release**: 34
 
 ## Popularity
 
-- **Stars**: 61,189 · **Forks**: 2,874 · **Open issues**: 2,751 · **Contributors**: 678
+- **Stars**: 61,202 · **Forks**: 2,874 · **Open issues**: 2,751 · **Contributors**: 679
 
 ## Totals (cumulative)
 
-- **Releases**: 143 · **Merged PRs**: 3348 · **Open PRs**: 276 · **Closed issues**: 1958 · **Open issues**: 793 · **Commits**: 4575
+- **Releases**: 143 · **Merged PRs**: 3349 · **Open PRs**: 274 · **Closed issues**: 1958 · **Open issues**: 793 · **Commits**: 4576
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 1 | 40 | 40 | 3 | 5 | 69 |
-| last60d | 2026-10-18 | 1 | 81 | 51 | 11 | 13 | 117 |
-| 90d | 2026-09-18 | 2 | 109 | 65 | 13 | 20 | 166 |
-| last180d | 2026-06-20 | 3 | 186 | 86 | 33 | 38 | 274 |
-| 360d | 2025-12-22 | 6 | 320 | 125 | 80 | 76 | 525 |
-| last720d | 2024-12-27 | 11 | 577 | 163 | 202 | 224 | 982 |
+| 30d | 2026-11-18 | 1 | 41 | 37 | 3 | 5 | 70 |
+| last60d | 2026-10-19 | 1 | 80 | 50 | 10 | 12 | 118 |
+| 90d | 2026-09-19 | 2 | 110 | 64 | 13 | 20 | 167 |
+| last180d | 2026-06-21 | 3 | 187 | 84 | 33 | 38 | 275 |
+| 360d | 2025-12-23 | 6 | 321 | 123 | 80 | 76 | 526 |
+| last720d | 2024-12-28 | 11 | 578 | 161 | 202 | 224 | 977 |
 
 ## Release assets
 
@@ -113,4 +113,4 @@ Install metadata for starship lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:37:27Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:57:22Z._
