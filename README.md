@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 61,253 · **Forks**: 2,875 · **Open issues**: 2,752 · **Contributors**: 682
+- **Stars**: 61,286 · **Forks**: 2,877 · **Open issues**: 2,752 · **Contributors**: 682
 
 ## Totals (cumulative)
 
-- **Releases**: 144 · **Merged PRs**: 3359 · **Open PRs**: 267 · **Closed issues**: 1961 · **Open issues**: 791 · **Commits**: 4584
+- **Releases**: 144 · **Merged PRs**: 3359 · **Open PRs**: 271 · **Closed issues**: 1961 · **Open issues**: 791 · **Commits**: 4584
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 2 | 48 | 30 | 5 | 4 | 53 |
-| last60d | 2026-10-21 | 2 | 83 | 43 | 12 | 10 | 110 |
-| 90d | 2026-09-21 | 3 | 117 | 55 | 15 | 18 | 165 |
-| last180d | 2026-06-23 | 4 | 194 | 79 | 35 | 37 | 271 |
-| 360d | 2025-12-25 | 7 | 330 | 118 | 82 | 75 | 516 |
-| last720d | 2024-12-30 | 12 | 588 | 156 | 204 | 223 | 983 |
+| 30d | 2026-11-21 | 2 | 47 | 33 | 5 | 4 | 53 |
+| last60d | 2026-10-22 | 2 | 81 | 46 | 12 | 10 | 110 |
+| 90d | 2026-09-22 | 3 | 117 | 59 | 15 | 18 | 165 |
+| last180d | 2026-06-24 | 4 | 194 | 83 | 34 | 37 | 271 |
+| 360d | 2025-12-26 | 7 | 330 | 122 | 82 | 75 | 516 |
+| last720d | 2024-12-31 | 12 | 587 | 160 | 204 | 222 | 982 |
 
 ## Release assets
 
@@ -104,23 +104,6 @@ Lowest-scoring checks:
 | [starship-x86_64-unknown-linux-musl.tar.gz](https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-unknown-linux-musl.tar.gz) | 5.3 MiB | `native/linux/x64/musl` |
 | [starship-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-unknown-linux-musl.tar.gz.sha256) | 65 B | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **180** distros on [repology.org](https://repology.org/project/starship). **11** are ✅ on the latest upstream release, **151** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.28.0` | ⚠️ outdated |
-| Debian 14 | `1.27.0` | ⚠️ outdated |
-| Debian 13 | `1.22.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.22.1` | ⚠️ outdated |
-| Arch | `1.28.1` | ✅ latest |
-| Homebrew | `1.28.1` | ✅ latest |
-| Nix unstable | `1.28.0` | ⚠️ outdated |
-| Void | `1.28.0` | ⚠️ outdated |
-| Alpine edge | `1.27.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.28.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for starship lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `starship` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -130,4 +113,4 @@ Install metadata for starship lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:52:07Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:30:10Z._
