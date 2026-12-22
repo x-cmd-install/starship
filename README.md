@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.28.1` (2026-12-19)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-21
 - **Assets in release**: 34
 
 ## Popularity
 
-- **Stars**: 61,286 · **Forks**: 2,877 · **Open issues**: 2,752 · **Contributors**: 682
+- **Stars**: 61,319 · **Forks**: 2,832 · **Open issues**: 2,752 · **Contributors**: 682
 
 ## Totals (cumulative)
 
-- **Releases**: 144 · **Merged PRs**: 3359 · **Open PRs**: 271 · **Closed issues**: 1961 · **Open issues**: 791 · **Commits**: 4584
+- **Releases**: 144 · **Merged PRs**: 3359 · **Open PRs**: 273 · **Closed issues**: 1961 · **Open issues**: 791 · **Commits**: 4585
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 2 | 47 | 33 | 5 | 4 | 53 |
-| last60d | 2026-10-22 | 2 | 81 | 46 | 12 | 10 | 110 |
-| 90d | 2026-09-22 | 3 | 117 | 59 | 15 | 18 | 165 |
-| last180d | 2026-06-24 | 4 | 194 | 83 | 34 | 37 | 271 |
-| 360d | 2025-12-26 | 7 | 330 | 122 | 82 | 75 | 516 |
-| last720d | 2024-12-31 | 12 | 587 | 160 | 204 | 222 | 982 |
+| 30d | 2026-11-22 | 2 | 46 | 34 | 5 | 4 | 54 |
+| last60d | 2026-10-23 | 2 | 78 | 48 | 12 | 10 | 111 |
+| 90d | 2026-09-23 | 3 | 116 | 59 | 15 | 18 | 166 |
+| last180d | 2026-06-25 | 4 | 194 | 85 | 34 | 36 | 272 |
+| 360d | 2025-12-27 | 7 | 328 | 124 | 81 | 75 | 517 |
+| last720d | 2025-01-01 | 12 | 586 | 162 | 203 | 222 | 982 |
 
 ## Release assets
 
@@ -113,4 +113,4 @@ Install metadata for starship lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:30:10Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:30:30Z._
