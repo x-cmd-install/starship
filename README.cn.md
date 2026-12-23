@@ -14,13 +14,13 @@ x install starship
 
 ## 代码洞察
 
-合计: **56,061** 行代码（覆盖前 5 种语言、共 **291** 个文件）。
+合计: **56,083** 行代码（覆盖前 5 种语言、共 **291** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Rust | 49,925 | 1,161 | 6,590 | 263 |
 | Json | 2,564 | 0 | 0 | 2 |
-| Toml | 2,215 | 33 | 559 | 17 |
+| Toml | 2,237 | 33 | 560 | 17 |
 | Sh | 644 | 82 | 129 | 5 |
 | PowerShell | 273 | 56 | 52 | 4 |
 
@@ -43,27 +43,27 @@ x install starship
 ## 发布
 
 - **最新版本**: `v1.28.1` (2026-12-19)
-- **最近提交**: 2026-12-21
+- **最近提交**: 2026-12-22
 - **Release 含资产**: 34 个
 
 ## 流行度
 
-- **Star**: 61,319 · **Fork**: 2,832 · **开放 issue**: 2,752 · **贡献者**: 682
+- **Star**: 61,352 · **Fork**: 2,837 · **开放 issue**: 2,753 · **贡献者**: 682
 
 ## 累计统计
 
-- **发布数**: 144 · **已合并 PR**: 3359 · **开放 PR**: 273 · **已关闭 issue**: 1961 · **开放 issue**: 791 · **提交数**: 4585
+- **发布数**: 144 · **已合并 PR**: 3363 · **开放 PR**: 273 · **已关闭 issue**: 1961 · **开放 issue**: 792 · **提交数**: 4590
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 2 | 46 | 34 | 5 | 4 | 54 |
-| last60d | 2026-10-23 | 2 | 78 | 48 | 12 | 10 | 111 |
-| 90d | 2026-09-23 | 3 | 116 | 59 | 15 | 18 | 166 |
-| last180d | 2026-06-25 | 4 | 194 | 85 | 34 | 36 | 272 |
-| 360d | 2025-12-27 | 7 | 328 | 124 | 81 | 75 | 517 |
-| last720d | 2025-01-01 | 12 | 586 | 162 | 203 | 222 | 982 |
+| 30d | 2026-11-23 | 2 | 47 | 34 | 5 | 5 | 59 |
+| last60d | 2026-10-24 | 2 | 82 | 47 | 12 | 11 | 116 |
+| 90d | 2026-09-24 | 3 | 118 | 59 | 15 | 18 | 171 |
+| last180d | 2026-06-26 | 4 | 198 | 85 | 34 | 37 | 277 |
+| 360d | 2025-12-28 | 7 | 332 | 124 | 81 | 76 | 522 |
+| last720d | 2025-01-02 | 12 | 590 | 162 | 203 | 221 | 987 |
 
 ## Release 资产
 
@@ -104,6 +104,23 @@ x install starship
 | [starship-x86_64-unknown-linux-musl.tar.gz](https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-unknown-linux-musl.tar.gz) | 5.3 MiB | `native/linux/x64/musl` |
 | [starship-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-unknown-linux-musl.tar.gz.sha256) | 65 B | `native/linux/x64/musl` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/starship) 上共有 **180** 个发行版报告此项目。**23** 个 ✅ 已是最新上游版本，**139** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `1.28.0` | ⚠️ outdated |
+| Debian 14 | `1.27.0` | ⚠️ outdated |
+| Debian 13 | `1.22.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.22.1` | ⚠️ outdated |
+| Arch | `1.28.1` | ✅ latest |
+| Homebrew | `1.28.1` | ✅ latest |
+| Nix unstable | `1.28.0` | ⚠️ outdated |
+| Void | `1.28.0` | ⚠️ outdated |
+| Alpine edge | `1.27.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.28.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 starship 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `starship` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -113,4 +130,4 @@ starship 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T07:30:32Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T06:36:29Z._
