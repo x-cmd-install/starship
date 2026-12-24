@@ -1,15 +1,26 @@
-- repo: freebsd
-  srcname: shells/starship
-  binname: starship
-  visiblename: shells/starship
-  version: 1.28.1
-  origversion: null
-  status: newest
-  summary: Cross-shell prompt for astronauts
+- repo: kali_rolling
+  subrepo: main
+  srcname: starship
+  binnames:
+    - starship
+  visiblename: starship
+  version: 1.27.0
+  origversion: 1.27.0-3
+  status: outdated
   maintainers:
-    - yuri@freebsd.org
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - eriol@debian.org
+    - ncts@debian.org
+    - sylvestre@debian.org
   categories:
-    - shells
+    - misc
+- repo: homebrew
+  srcname: starship
+  visiblename: starship
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Cross-shell prompt for astronauts
 - repo: aerynos
   srcname: starship
   visiblename: starship
@@ -17,419 +28,6 @@
   origversion: null
   status: newest
   summary: The minimal, blazing-fast, and infinitely customizable prompt for any shell!
-  licenses:
-    - ISC
-- repo: chimera
-  subrepo: user
-  srcname: starship
-  binname: starship-doc
-  visiblename: starship-doc
-  version: 1.25.1
-  origversion: 1.25.1-r0
-  status: outdated
-  summary: Cross-shell prompt (documentation)
-  licenses:
-    - ISC
-- repo: alpine_3_21
-  subrepo: community
-  srcname: starship
-  binname: starship
-  visiblename: starship
-  version: 1.20.1
-  origversion: 1.20.1-r0
-  status: outdated
-  summary: Minimal, blazing-fast and infinitely customizable prompt for any shell
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - ISC
-- repo: alpine_3_21
-  subrepo: community
-  srcname: starship
-  binname: starship-bash-completion
-  visiblename: starship-bash-completion
-  version: 1.20.1
-  origversion: 1.20.1-r0
-  status: outdated
-  summary: Bash completions for starship
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - ISC
-- repo: alpine_3_21
-  subrepo: community
-  srcname: starship
-  binname: starship-fish-completion
-  visiblename: starship-fish-completion
-  version: 1.20.1
-  origversion: 1.20.1-r0
-  status: outdated
-  summary: Fish completions for starship
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - ISC
-- repo: alpine_3_21
-  subrepo: community
-  srcname: starship
-  binname: starship-zsh-completion
-  visiblename: starship-zsh-completion
-  version: 1.20.1
-  origversion: 1.20.1-r0
-  status: outdated
-  summary: Zsh completions for starship
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - ISC
-- repo: alpine_3_21
-  subrepo: community
-  srcname: starship
-  binname: starship-zsh-plugin
-  visiblename: starship-zsh-plugin
-  version: 1.20.1
-  origversion: 1.20.1-r0
-  status: outdated
-  summary: Minimal, blazing-fast and infinitely customizable prompt for any shell (Zsh plugin)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - ISC
-- repo: alpine_3_22
-  subrepo: community
-  srcname: starship
-  binname: starship
-  visiblename: starship
-  version: 1.22.1
-  origversion: 1.22.1-r0
-  status: outdated
-  summary: Minimal, blazing-fast and infinitely customizable prompt for any shell
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - ISC
-- repo: alpine_3_22
-  subrepo: community
-  srcname: starship
-  binname: starship-bash-completion
-  visiblename: starship-bash-completion
-  version: 1.22.1
-  origversion: 1.22.1-r0
-  status: outdated
-  summary: Bash completions for starship
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - ISC
-- repo: alpine_3_22
-  subrepo: community
-  srcname: starship
-  binname: starship-fish-completion
-  visiblename: starship-fish-completion
-  version: 1.22.1
-  origversion: 1.22.1-r0
-  status: outdated
-  summary: Fish completions for starship
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - ISC
-- repo: pkgsrc_2026_2
-  srcname: shells/starship
-  binname: starship
-  visiblename: shells/starship
-  version: 1.25.1
-  origversion: null
-  status: outdated
-  summary: Fast, customizable cross-shell prompt
-  maintainers:
-    - mj@mjturner.net
-  categories:
-    - shells
-- repo: alpine_3_22
-  subrepo: community
-  srcname: starship
-  binname: starship-zsh-completion
-  visiblename: starship-zsh-completion
-  version: 1.22.1
-  origversion: 1.22.1-r0
-  status: outdated
-  summary: Zsh completions for starship
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - ISC
-- repo: alpine_3_22
-  subrepo: community
-  srcname: starship
-  binname: starship-zsh-plugin
-  visiblename: starship-zsh-plugin
-  version: 1.22.1
-  origversion: 1.22.1-r0
-  status: outdated
-  summary: Minimal, blazing-fast and infinitely customizable prompt for any shell (Zsh plugin)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - ISC
-- repo: alpine_3_23
-  subrepo: community
-  srcname: starship
-  binname: starship
-  visiblename: starship
-  version: 1.24.2
-  origversion: 1.24.2-r0
-  status: outdated
-  summary: Minimal, blazing-fast and infinitely customizable prompt for any shell
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - ISC
-- repo: alpine_3_23
-  subrepo: community
-  srcname: starship
-  binname: starship-bash-completion
-  visiblename: starship-bash-completion
-  version: 1.24.2
-  origversion: 1.24.2-r0
-  status: outdated
-  summary: Bash completions for starship
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - ISC
-- repo: alpine_3_23
-  subrepo: community
-  srcname: starship
-  binname: starship-fish-completion
-  visiblename: starship-fish-completion
-  version: 1.24.2
-  origversion: 1.24.2-r0
-  status: outdated
-  summary: Fish completions for starship
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - ISC
-- repo: alpine_3_23
-  subrepo: community
-  srcname: starship
-  binname: starship-zsh-completion
-  visiblename: starship-zsh-completion
-  version: 1.24.2
-  origversion: 1.24.2-r0
-  status: outdated
-  summary: Zsh completions for starship
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - ISC
-- repo: alpine_3_23
-  subrepo: community
-  srcname: starship
-  binname: starship-zsh-plugin
-  visiblename: starship-zsh-plugin
-  version: 1.24.2
-  origversion: 1.24.2-r0
-  status: outdated
-  summary: Minimal, blazing-fast and infinitely customizable prompt for any shell (Zsh plugin)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - ISC
-- repo: alpine_3_24
-  subrepo: community
-  srcname: starship
-  binname: starship
-  visiblename: starship
-  version: 1.24.2
-  origversion: 1.24.2-r0
-  status: outdated
-  summary: Minimal, blazing-fast and infinitely customizable prompt for any shell
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - ISC
-- repo: alpine_3_24
-  subrepo: community
-  srcname: starship
-  binname: starship-bash-completion
-  visiblename: starship-bash-completion
-  version: 1.24.2
-  origversion: 1.24.2-r0
-  status: outdated
-  summary: Bash completions for starship
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - ISC
-- repo: alpine_3_24
-  subrepo: community
-  srcname: starship
-  binname: starship-fish-completion
-  visiblename: starship-fish-completion
-  version: 1.24.2
-  origversion: 1.24.2-r0
-  status: outdated
-  summary: Fish completions for starship
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - ISC
-- repo: alpine_3_24
-  subrepo: community
-  srcname: starship
-  binname: starship-zsh-completion
-  visiblename: starship-zsh-completion
-  version: 1.24.2
-  origversion: 1.24.2-r0
-  status: outdated
-  summary: Zsh completions for starship
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - ISC
-- repo: alpine_3_24
-  subrepo: community
-  srcname: starship
-  binname: starship-zsh-plugin
-  visiblename: starship-zsh-plugin
-  version: 1.24.2
-  origversion: 1.24.2-r0
-  status: outdated
-  summary: Minimal, blazing-fast and infinitely customizable prompt for any shell (Zsh plugin)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - ISC
-- repo: alpine_3_25
-  subrepo: community
-  srcname: starship
-  binname: starship
-  visiblename: starship
-  version: 1.27.0
-  origversion: 1.27.0-r0
-  status: outdated
-  summary: Minimal, blazing-fast and infinitely customizable prompt for any shell
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - ISC
-- repo: alpine_3_25
-  subrepo: community
-  srcname: starship
-  binname: starship-bash-completion
-  visiblename: starship-bash-completion
-  version: 1.27.0
-  origversion: 1.27.0-r0
-  status: outdated
-  summary: Bash completions for starship
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - ISC
-- repo: alpine_3_25
-  subrepo: community
-  srcname: starship
-  binname: starship-fish-completion
-  visiblename: starship-fish-completion
-  version: 1.27.0
-  origversion: 1.27.0-r0
-  status: outdated
-  summary: Fish completions for starship
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - ISC
-- repo: alpine_3_25
-  subrepo: community
-  srcname: starship
-  binname: starship-zsh-completion
-  visiblename: starship-zsh-completion
-  version: 1.27.0
-  origversion: 1.27.0-r0
-  status: outdated
-  summary: Zsh completions for starship
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - ISC
-- repo: alpine_3_25
-  subrepo: community
-  srcname: starship
-  binname: starship-zsh-plugin
-  visiblename: starship-zsh-plugin
-  version: 1.27.0
-  origversion: 1.27.0-r0
-  status: outdated
-  summary: Minimal, blazing-fast and infinitely customizable prompt for any shell (Zsh plugin)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - ISC
-- repo: alpine_edge
-  subrepo: community
-  srcname: starship
-  binname: starship
-  visiblename: starship
-  version: 1.27.0
-  origversion: 1.27.0-r0
-  status: outdated
-  summary: Minimal, blazing-fast and infinitely customizable prompt for any shell
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - ISC
-- repo: alpine_edge
-  subrepo: community
-  srcname: starship
-  binname: starship-bash-completion
-  visiblename: starship-bash-completion
-  version: 1.27.0
-  origversion: 1.27.0-r0
-  status: outdated
-  summary: Bash completions for starship
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - ISC
-- repo: alpine_edge
-  subrepo: community
-  srcname: starship
-  binname: starship-fish-completion
-  visiblename: starship-fish-completion
-  version: 1.27.0
-  origversion: 1.27.0-r0
-  status: outdated
-  summary: Fish completions for starship
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - ISC
-- repo: alpine_edge
-  subrepo: community
-  srcname: starship
-  binname: starship-zsh-completion
-  visiblename: starship-zsh-completion
-  version: 1.27.0
-  origversion: 1.27.0-r0
-  status: outdated
-  summary: Zsh completions for starship
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - ISC
-- repo: alpine_edge
-  subrepo: community
-  srcname: starship
-  binname: starship-zsh-plugin
-  visiblename: starship-zsh-plugin
-  version: 1.27.0
-  origversion: 1.27.0-r0
-  status: outdated
-  summary: Minimal, blazing-fast and infinitely customizable prompt for any shell (Zsh plugin)
-  maintainers:
-    - jakub@jirutka.cz
   licenses:
     - ISC
 - repo: alt_p11
@@ -448,6 +46,403 @@
     - ISC
   categories:
     - Shells
+- repo: alpine_3_21
+  subrepo: community
+  srcname: starship
+  binname: starship
+  visiblename: starship
+  version: 1.20.1
+  origversion: 1.20.1-r0
+  status: outdated
+  summary: Minimal, blazing-fast and infinitely customizable prompt for any shell
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - ISC
+- repo: alpine_3_21
+  subrepo: community
+  srcname: starship
+  binname: starship-bash-completion
+  visiblename: starship-bash-completion
+  version: 1.20.1
+  origversion: 1.20.1-r0
+  status: outdated
+  summary: Bash completions for starship
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - ISC
+- repo: alpine_3_21
+  subrepo: community
+  srcname: starship
+  binname: starship-fish-completion
+  visiblename: starship-fish-completion
+  version: 1.20.1
+  origversion: 1.20.1-r0
+  status: outdated
+  summary: Fish completions for starship
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - ISC
+- repo: alpine_3_21
+  subrepo: community
+  srcname: starship
+  binname: starship-zsh-completion
+  visiblename: starship-zsh-completion
+  version: 1.20.1
+  origversion: 1.20.1-r0
+  status: outdated
+  summary: Zsh completions for starship
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - ISC
+- repo: alpine_3_21
+  subrepo: community
+  srcname: starship
+  binname: starship-zsh-plugin
+  visiblename: starship-zsh-plugin
+  version: 1.20.1
+  origversion: 1.20.1-r0
+  status: outdated
+  summary: Minimal, blazing-fast and infinitely customizable prompt for any shell (Zsh plugin)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - ISC
+- repo: alpine_3_22
+  subrepo: community
+  srcname: starship
+  binname: starship
+  visiblename: starship
+  version: 1.22.1
+  origversion: 1.22.1-r0
+  status: outdated
+  summary: Minimal, blazing-fast and infinitely customizable prompt for any shell
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - ISC
+- repo: alpine_3_22
+  subrepo: community
+  srcname: starship
+  binname: starship-bash-completion
+  visiblename: starship-bash-completion
+  version: 1.22.1
+  origversion: 1.22.1-r0
+  status: outdated
+  summary: Bash completions for starship
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - ISC
+- repo: alpine_3_22
+  subrepo: community
+  srcname: starship
+  binname: starship-fish-completion
+  visiblename: starship-fish-completion
+  version: 1.22.1
+  origversion: 1.22.1-r0
+  status: outdated
+  summary: Fish completions for starship
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - ISC
+- repo: alpine_3_22
+  subrepo: community
+  srcname: starship
+  binname: starship-zsh-completion
+  visiblename: starship-zsh-completion
+  version: 1.22.1
+  origversion: 1.22.1-r0
+  status: outdated
+  summary: Zsh completions for starship
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - ISC
+- repo: alpine_3_22
+  subrepo: community
+  srcname: starship
+  binname: starship-zsh-plugin
+  visiblename: starship-zsh-plugin
+  version: 1.22.1
+  origversion: 1.22.1-r0
+  status: outdated
+  summary: Minimal, blazing-fast and infinitely customizable prompt for any shell (Zsh plugin)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - ISC
+- repo: alpine_3_23
+  subrepo: community
+  srcname: starship
+  binname: starship
+  visiblename: starship
+  version: 1.24.2
+  origversion: 1.24.2-r0
+  status: outdated
+  summary: Minimal, blazing-fast and infinitely customizable prompt for any shell
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - ISC
+- repo: alpine_3_23
+  subrepo: community
+  srcname: starship
+  binname: starship-bash-completion
+  visiblename: starship-bash-completion
+  version: 1.24.2
+  origversion: 1.24.2-r0
+  status: outdated
+  summary: Bash completions for starship
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - ISC
+- repo: alpine_3_23
+  subrepo: community
+  srcname: starship
+  binname: starship-fish-completion
+  visiblename: starship-fish-completion
+  version: 1.24.2
+  origversion: 1.24.2-r0
+  status: outdated
+  summary: Fish completions for starship
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - ISC
+- repo: alpine_3_23
+  subrepo: community
+  srcname: starship
+  binname: starship-zsh-completion
+  visiblename: starship-zsh-completion
+  version: 1.24.2
+  origversion: 1.24.2-r0
+  status: outdated
+  summary: Zsh completions for starship
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - ISC
+- repo: alpine_3_23
+  subrepo: community
+  srcname: starship
+  binname: starship-zsh-plugin
+  visiblename: starship-zsh-plugin
+  version: 1.24.2
+  origversion: 1.24.2-r0
+  status: outdated
+  summary: Minimal, blazing-fast and infinitely customizable prompt for any shell (Zsh plugin)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - ISC
+- repo: alpine_3_24
+  subrepo: community
+  srcname: starship
+  binname: starship
+  visiblename: starship
+  version: 1.24.2
+  origversion: 1.24.2-r0
+  status: outdated
+  summary: Minimal, blazing-fast and infinitely customizable prompt for any shell
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - ISC
+- repo: alpine_3_24
+  subrepo: community
+  srcname: starship
+  binname: starship-bash-completion
+  visiblename: starship-bash-completion
+  version: 1.24.2
+  origversion: 1.24.2-r0
+  status: outdated
+  summary: Bash completions for starship
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - ISC
+- repo: alpine_3_24
+  subrepo: community
+  srcname: starship
+  binname: starship-fish-completion
+  visiblename: starship-fish-completion
+  version: 1.24.2
+  origversion: 1.24.2-r0
+  status: outdated
+  summary: Fish completions for starship
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - ISC
+- repo: alpine_3_24
+  subrepo: community
+  srcname: starship
+  binname: starship-zsh-completion
+  visiblename: starship-zsh-completion
+  version: 1.24.2
+  origversion: 1.24.2-r0
+  status: outdated
+  summary: Zsh completions for starship
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - ISC
+- repo: alpine_3_24
+  subrepo: community
+  srcname: starship
+  binname: starship-zsh-plugin
+  visiblename: starship-zsh-plugin
+  version: 1.24.2
+  origversion: 1.24.2-r0
+  status: outdated
+  summary: Minimal, blazing-fast and infinitely customizable prompt for any shell (Zsh plugin)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - ISC
+- repo: alpine_3_25
+  subrepo: community
+  srcname: starship
+  binname: starship
+  visiblename: starship
+  version: 1.27.0
+  origversion: 1.27.0-r0
+  status: outdated
+  summary: Minimal, blazing-fast and infinitely customizable prompt for any shell
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - ISC
+- repo: alpine_3_25
+  subrepo: community
+  srcname: starship
+  binname: starship-bash-completion
+  visiblename: starship-bash-completion
+  version: 1.27.0
+  origversion: 1.27.0-r0
+  status: outdated
+  summary: Bash completions for starship
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - ISC
+- repo: alpine_3_25
+  subrepo: community
+  srcname: starship
+  binname: starship-fish-completion
+  visiblename: starship-fish-completion
+  version: 1.27.0
+  origversion: 1.27.0-r0
+  status: outdated
+  summary: Fish completions for starship
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - ISC
+- repo: alpine_3_25
+  subrepo: community
+  srcname: starship
+  binname: starship-zsh-completion
+  visiblename: starship-zsh-completion
+  version: 1.27.0
+  origversion: 1.27.0-r0
+  status: outdated
+  summary: Zsh completions for starship
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - ISC
+- repo: alpine_3_25
+  subrepo: community
+  srcname: starship
+  binname: starship-zsh-plugin
+  visiblename: starship-zsh-plugin
+  version: 1.27.0
+  origversion: 1.27.0-r0
+  status: outdated
+  summary: Minimal, blazing-fast and infinitely customizable prompt for any shell (Zsh plugin)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - ISC
+- repo: alpine_edge
+  subrepo: community
+  srcname: starship
+  binname: starship
+  visiblename: starship
+  version: 1.27.0
+  origversion: 1.27.0-r0
+  status: outdated
+  summary: Minimal, blazing-fast and infinitely customizable prompt for any shell
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - ISC
+- repo: alpine_edge
+  subrepo: community
+  srcname: starship
+  binname: starship-bash-completion
+  visiblename: starship-bash-completion
+  version: 1.27.0
+  origversion: 1.27.0-r0
+  status: outdated
+  summary: Bash completions for starship
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - ISC
+- repo: alpine_edge
+  subrepo: community
+  srcname: starship
+  binname: starship-fish-completion
+  visiblename: starship-fish-completion
+  version: 1.27.0
+  origversion: 1.27.0-r0
+  status: outdated
+  summary: Fish completions for starship
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - ISC
+- repo: alpine_edge
+  subrepo: community
+  srcname: starship
+  binname: starship-zsh-completion
+  visiblename: starship-zsh-completion
+  version: 1.27.0
+  origversion: 1.27.0-r0
+  status: outdated
+  summary: Zsh completions for starship
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - ISC
+- repo: alpine_edge
+  subrepo: community
+  srcname: starship
+  binname: starship-zsh-plugin
+  visiblename: starship-zsh-plugin
+  version: 1.27.0
+  origversion: 1.27.0-r0
+  status: outdated
+  summary: Minimal, blazing-fast and infinitely customizable prompt for any shell (Zsh plugin)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - ISC
+- repo: crates_io
+  srcname: starship
+  visiblename: starship
+  version: 1.28.1
+  origversion: null
+  status: newest
+  summary: "The minimal, blazing-fast, and infinitely customizable prompt for any shell! ☄\U0001F30C️"
 - repo: altsisyphus
   srcname: starship
   binnames:
@@ -535,6 +530,17 @@
 - repo: chimera
   subrepo: user
   srcname: starship
+  binname: starship-doc
+  visiblename: starship-doc
+  version: 1.25.1
+  origversion: 1.25.1-r0
+  status: outdated
+  summary: Cross-shell prompt (documentation)
+  licenses:
+    - ISC
+- repo: chimera
+  subrepo: user
+  srcname: starship
   binname: starship-fishcomp
   visiblename: starship-fishcomp
   version: 1.25.1
@@ -595,13 +601,6 @@
   summary: Cross-shell prompt for astronauts
   licenses:
     - ISC
-- repo: crates_io
-  srcname: starship
-  visiblename: starship
-  version: 1.28.1
-  origversion: null
-  status: newest
-  summary: "The minimal, blazing-fast, and infinitely customizable prompt for any shell! ☄\U0001F30C️"
 - repo: debian_13
   subrepo: trixie/main
   srcname: starship
@@ -678,6 +677,18 @@
     - fallback-mnt-exherbo@repology
   categories:
     - app-shells
+- repo: freebsd
+  srcname: shells/starship
+  binname: starship
+  visiblename: shells/starship
+  version: 1.28.1
+  origversion: null
+  status: newest
+  summary: Cross-shell prompt for astronauts
+  maintainers:
+    - yuri@freebsd.org
+  categories:
+    - shells
 - repo: gentoo
   srcname: app-shells/starship
   visiblename: app-shells/starship
@@ -766,29 +777,6 @@
   origversion: null
   status: newest
   summary: Cross-shell prompt for astronauts
-- repo: homebrew
-  srcname: starship
-  visiblename: starship
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Cross-shell prompt for astronauts
-- repo: kali_rolling
-  subrepo: main
-  srcname: starship
-  binnames:
-    - starship
-  visiblename: starship
-  version: 1.27.0
-  origversion: 1.27.0-3
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - eriol@debian.org
-    - ncts@debian.org
-    - sylvestre@debian.org
-  categories:
-    - misc
 - repo: kaos
   subrepo: apps
   srcname: starship
@@ -929,9 +917,9 @@
   srcname: starship
   binname: starship
   visiblename: starship
-  version: 1.28.0
-  origversion: 1.28.0-1
-  status: outdated
+  version: 1.28.1
+  origversion: 1.28.1-1
+  status: newest
   summary: The cross-shell prompt for astronauts
   licenses:
     - ISC
@@ -1131,22 +1119,6 @@
   maintainers:
     - 37895518+charitarthchugh@users.noreply.github.com
 - repo: parrot
-  subrepo: parrot/main
-  srcname: starship
-  binnames:
-    - starship
-  visiblename: starship
-  version: 1.22.1
-  origversion: 1.22.1-5
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - eriol@debian.org
-    - ncts@debian.org
-    - sylvestre@debian.org
-  categories:
-    - misc
-- repo: parrot
   subrepo: parrot-updates/main
   srcname: starship
   binnames:
@@ -1162,6 +1134,34 @@
     - sylvestre@debian.org
   categories:
     - misc
+- repo: parrot
+  subrepo: parrot/main
+  srcname: starship
+  binnames:
+    - starship
+  visiblename: starship
+  version: 1.22.1
+  origversion: 1.22.1-5
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - eriol@debian.org
+    - ncts@debian.org
+    - sylvestre@debian.org
+  categories:
+    - misc
+- repo: pkgsrc_2026_2
+  srcname: shells/starship
+  binname: starship
+  visiblename: shells/starship
+  version: 1.25.1
+  origversion: null
+  status: outdated
+  summary: Fast, customizable cross-shell prompt
+  maintainers:
+    - mj@mjturner.net
+  categories:
+    - shells
 - repo: pkgsrc_2026_3
   srcname: shells/starship
   binname: starship
@@ -1456,18 +1456,6 @@
     - ISC
   categories:
     - Unspecified
-- repo: terra_41
-  srcname: rust-starship
-  binname: rust-starship+starship-battery-devel
-  visiblename: rust-starship+starship-battery-devel
-  version: 1.23.0
-  origversion: 1.23.0-1.fc41
-  status: outdated
-  summary: "Minimal, blazing-fast, and infinitely customizable prompt for any shell! ☄\U0001F30C️"
-  licenses:
-    - ISC
-  categories:
-    - Unspecified
 - repo: terra_40
   srcname: rust-starship
   binname: starship
@@ -1638,6 +1626,18 @@
     - Unspecified
 - repo: terra_41
   srcname: rust-starship
+  binname: rust-starship+starship-battery-devel
+  visiblename: rust-starship+starship-battery-devel
+  version: 1.23.0
+  origversion: 1.23.0-1.fc41
+  status: outdated
+  summary: "Minimal, blazing-fast, and infinitely customizable prompt for any shell! ☄\U0001F30C️"
+  licenses:
+    - ISC
+  categories:
+    - Unspecified
+- repo: terra_41
+  srcname: rust-starship
   binname: rust-starship-debugsource
   visiblename: rust-starship-debugsource
   version: 1.23.0
@@ -1768,6 +1768,22 @@
     - ISC
   categories:
     - Unspecified
+- repo: ubuntu_26_04
+  subrepo: resolute/universe
+  srcname: starship
+  binnames:
+    - starship
+  visiblename: starship
+  version: 1.22.1
+  origversion: 1.22.1-9ubuntu1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - eriol@debian.org
+    - ncts@debian.org
+    - sylvestre@debian.org
+  categories:
+    - universe/misc
 - repo: terra_rawhide
   srcname: rust-starship
   binname: rust-starship+battery-devel
@@ -2016,22 +2032,6 @@
     - sylvestre@debian.org
   categories:
     - universe/misc
-- repo: ubuntu_26_04
-  subrepo: resolute/universe
-  srcname: starship
-  binnames:
-    - starship
-  visiblename: starship
-  version: 1.22.1
-  origversion: 1.22.1-9ubuntu1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - eriol@debian.org
-    - ncts@debian.org
-    - sylvestre@debian.org
-  categories:
-    - universe/misc
 - repo: ubuntu_26_10
   subrepo: stonking/universe
   srcname: starship
@@ -2064,6 +2064,18 @@
     - sylvestre@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: starship-git
+  binname: starship-git
+  visiblename: starship-git
+  version: 1.23.0.3901.gfe184e648
+  origversion: 1.23.0.3901.gfe184e648-1
+  status: rolling
+  summary: The cross-shell prompt for astronauts
+  maintainers:
+    - wcasanova@aur
+  licenses:
+    - ISC
 - repo: void_x86_64
   subrepo: x86_64
   srcname: starship
@@ -2087,6 +2099,20 @@
   summary: The cross-shell prompt for astronauts
   maintainers:
     - wonkru-dev@proton.me
+- repo: alpine_3_18
+  subrepo: community
+  srcname: starship
+  binname: starship-zsh-completion
+  visiblename: starship-zsh-completion
+  version: 1.14.2
+  origversion: 1.14.2-r0
+  status: outdated
+  summary: Zsh completions for starship
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - ISC
+  vulnerable: true
 - repo: alpine_3_18
   subrepo: community
   srcname: starship
@@ -2124,20 +2150,6 @@
   origversion: 1.14.2-r0
   status: outdated
   summary: Fish completions for starship
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - ISC
-  vulnerable: true
-- repo: alpine_3_18
-  subrepo: community
-  srcname: starship
-  binname: starship-zsh-completion
-  visiblename: starship-zsh-completion
-  version: 1.14.2
-  origversion: 1.14.2-r0
-  status: outdated
-  summary: Zsh completions for starship
   maintainers:
     - jakub@jirutka.cz
   licenses:

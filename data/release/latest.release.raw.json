@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 13646284,
       "digest": "sha256:7152658ab525dabfe6f6a81bfbb7c44a0cf00041eb19b9af7e8c4629b6fcbae4",
-      "download_count": 40,
+      "download_count": 46,
       "created_at": "2026-12-19T17:42:08Z",
       "updated_at": "2026-12-19T17:42:10Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-aarch64-apple-darwin.pkg"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:00a657b6b27f7865ce6b4d97b6e81bd3f3b77e2260e789b9aefdcc33d21736a8",
-      "download_count": 38,
+      "download_count": 70,
       "created_at": "2026-12-19T17:42:08Z",
       "updated_at": "2026-12-19T17:42:08Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-aarch64-apple-darwin.pkg.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 4456110,
       "digest": "sha256:96fa6d873e164a4a426bdf4189858c6b8ccf7d29375ca2f5b2e6f8082509c8e5",
-      "download_count": 2523,
+      "download_count": 3152,
       "created_at": "2026-12-19T17:42:08Z",
       "updated_at": "2026-12-19T17:42:09Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-aarch64-apple-darwin.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:5e22282851384fda43b70c2d6038ad2c6bf5031eba30482f36c1f24ee6cacfd2",
-      "download_count": 138,
+      "download_count": 219,
       "created_at": "2026-12-19T17:42:08Z",
       "updated_at": "2026-12-19T17:42:08Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-aarch64-apple-darwin.tar.gz.sha256"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 6234112,
       "digest": "sha256:806e35499ababfe50beba0362c4b114c99f3196bb6ab5b280946a419730e78b2",
-      "download_count": 358,
+      "download_count": 411,
       "created_at": "2026-12-19T17:42:08Z",
       "updated_at": "2026-12-19T17:42:09Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-aarch64-pc-windows-msvc.msi"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:88b937c069e650be4b213061ef4f9c9de7f7566a0e34a8c471b23118d810649d",
-      "download_count": 34,
+      "download_count": 66,
       "created_at": "2026-12-19T17:42:09Z",
       "updated_at": "2026-12-19T17:42:09Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-aarch64-pc-windows-msvc.msi.sha256"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 5021447,
       "digest": "sha256:8036aa2d863278520252406757e55966e870b3ee5daf5bfd4b521c78b7d280d1",
-      "download_count": 186,
+      "download_count": 216,
       "created_at": "2026-12-19T17:42:09Z",
       "updated_at": "2026-12-19T17:42:10Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-aarch64-pc-windows-msvc.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:636da6e2b547b49ed12ea68a8a7b338c407db01946766e310781d5c9afca6f3f",
-      "download_count": 90,
+      "download_count": 123,
       "created_at": "2026-12-19T17:42:09Z",
       "updated_at": "2026-12-19T17:42:10Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-aarch64-pc-windows-msvc.zip.sha256"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 5016708,
       "digest": "sha256:d75976c3c9dc52da148657e7615ac04f7aa93ae0c87e5c67cd938e252812bdb4",
-      "download_count": 4097,
+      "download_count": 5746,
       "created_at": "2026-12-19T17:42:10Z",
       "updated_at": "2026-12-19T17:42:10Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-aarch64-unknown-linux-musl.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:4413a84f737605289e6333f481c8542645ec453f0f44bd0849a78a0694e61b1b",
-      "download_count": 831,
+      "download_count": 1100,
       "created_at": "2026-12-19T17:42:10Z",
       "updated_at": "2026-12-19T17:42:10Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-aarch64-unknown-linux-musl.tar.gz.sha256"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 5205296,
       "digest": "sha256:560a789306e9c4bd8846755c0e4f6a01b0aecfcf55026b1ccd17da1bdc30d5b1",
-      "download_count": 58,
+      "download_count": 70,
       "created_at": "2026-12-19T17:42:10Z",
       "updated_at": "2026-12-19T17:42:11Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-arm-unknown-linux-musleabihf.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:a0c0b36273c4b55ab6f0db53bf294b6aba19395dab2dec4f9a151a1387fc828d",
-      "download_count": 35,
+      "download_count": 68,
       "created_at": "2026-12-19T17:42:10Z",
       "updated_at": "2026-12-19T17:42:11Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-arm-unknown-linux-musleabihf.tar.gz.sha256"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 6144000,
       "digest": "sha256:c18a1e079f5fa4d2f0e4c354ed7dff369b38b93de77294329a1a21facf3096db",
-      "download_count": 139,
+      "download_count": 155,
       "created_at": "2026-12-19T17:42:11Z",
       "updated_at": "2026-12-19T17:42:11Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-i686-pc-windows-msvc.msi"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:1e01eb9b994a3decc77dbf904450ffe77f4d95ff1665b8fd4f35df04068b4450",
-      "download_count": 30,
+      "download_count": 62,
       "created_at": "2026-12-19T17:42:11Z",
       "updated_at": "2026-12-19T17:42:11Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-i686-pc-windows-msvc.msi.sha256"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 4940107,
       "digest": "sha256:4237d50e8459c17629dfd9ccc3c693775ce3e0927a4a551ee4bf3da72cd29723",
-      "download_count": 87,
+      "download_count": 105,
       "created_at": "2026-12-19T17:42:11Z",
       "updated_at": "2026-12-19T17:42:12Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-i686-pc-windows-msvc.zip"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:7d41846298d3ccae90f13f4a5953f9cbd353a377982f6c1aa529492ce1fe2ef1",
-      "download_count": 79,
+      "download_count": 113,
       "created_at": "2026-12-19T17:42:11Z",
       "updated_at": "2026-12-19T17:42:12Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-i686-pc-windows-msvc.zip.sha256"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 5353136,
       "digest": "sha256:6d219f2e561c58a455b8e95a11a05111bb09e582347f8e2e017cb28493450a12",
-      "download_count": 42,
+      "download_count": 49,
       "created_at": "2026-12-19T17:42:12Z",
       "updated_at": "2026-12-19T17:42:12Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-i686-unknown-linux-musl.tar.gz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:68df10c2094a2bd0f34c84236e065e4cd0af16e1332d6949ab86be0874bdeb9f",
-      "download_count": 32,
+      "download_count": 64,
       "created_at": "2026-12-19T17:42:12Z",
       "updated_at": "2026-12-19T17:42:12Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-i686-unknown-linux-musl.tar.gz.sha256"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 5372061,
       "digest": "sha256:bb6a98e15c68b4420d3b491a366e26e40d225ae027d6b98c563a745172ad4053",
-      "download_count": 26,
+      "download_count": 30,
       "created_at": "2026-12-19T17:42:12Z",
       "updated_at": "2026-12-19T17:42:12Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-riscv64gc-unknown-linux-musl.tar.gz"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:4e05eaa8508ae50181d84684fc39e621be2a2d1f79059ce7232c9a90cf03cc5c",
-      "download_count": 34,
+      "download_count": 66,
       "created_at": "2026-12-19T17:42:12Z",
       "updated_at": "2026-12-19T17:42:12Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-riscv64gc-unknown-linux-musl.tar.gz.sha256"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 14192603,
       "digest": "sha256:b0f60a8f88707b8b60841504f51792e5cde1de941207cffffa006343687c6f2d",
-      "download_count": 27,
+      "download_count": 31,
       "created_at": "2026-12-19T17:42:12Z",
       "updated_at": "2026-12-19T17:42:14Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-apple-darwin.pkg"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:16c406ab7a1b6b30567716e2e65f8cfcfdcdf206bc224dc6640b762991ea0dfa",
-      "download_count": 30,
+      "download_count": 62,
       "created_at": "2026-12-19T17:42:12Z",
       "updated_at": "2026-12-19T17:42:13Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-apple-darwin.pkg.sha256"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 5002067,
       "digest": "sha256:d889ede64e6adfc030c3c096ba876f36ac2f9ccbf65e77a97541720ebb300f7e",
-      "download_count": 566,
+      "download_count": 656,
       "created_at": "2026-12-19T17:42:13Z",
       "updated_at": "2026-12-19T17:42:14Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-apple-darwin.tar.gz"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:ba02409b6a61d576b67f70ab319341df702221103fc30efbb02e83d9556f7828",
-      "download_count": 85,
+      "download_count": 131,
       "created_at": "2026-12-19T17:42:13Z",
       "updated_at": "2026-12-19T17:42:13Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-apple-darwin.tar.gz.sha256"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 6692864,
       "digest": "sha256:32ac4690fceee61cb7d8e66232d6f8d8cc11fde13e26443fc291729cff371bc9",
-      "download_count": 10588,
+      "download_count": 12348,
       "created_at": "2026-12-19T17:42:13Z",
       "updated_at": "2026-12-19T17:42:14Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-pc-windows-msvc.msi"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:14ac87dc0676ecb1423f44df0a22b9da534d94e8e1107c09c1b1a4c30771e294",
-      "download_count": 47,
+      "download_count": 81,
       "created_at": "2026-12-19T17:42:13Z",
       "updated_at": "2026-12-19T17:42:13Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-pc-windows-msvc.msi.sha256"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 5464282,
       "digest": "sha256:902e7e321b0021e88a27d4faabd0d04798346a18721b857f139ef62e2d532601",
-      "download_count": 4634,
+      "download_count": 5441,
       "created_at": "2026-12-19T17:42:13Z",
       "updated_at": "2026-12-19T17:42:14Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-pc-windows-msvc.zip"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:fac7f0cce8b7e9162dcc986594faecdcc097e26b3ddd948a2848abf996e1fbd8",
-      "download_count": 208,
+      "download_count": 270,
       "created_at": "2026-12-19T17:42:14Z",
       "updated_at": "2026-12-19T17:42:14Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-pc-windows-msvc.zip.sha256"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 5392154,
       "digest": "sha256:7b9e7edf9cba5428249d60777e5d556dd1d6ca1eb8fe63cdd64958e3527127f3",
-      "download_count": 15,
+      "download_count": 20,
       "created_at": "2026-12-19T17:42:14Z",
       "updated_at": "2026-12-19T17:42:15Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-unknown-freebsd.tar.gz"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:a28d9f8c228f2eedbc01f441eec6f8f4c33e05ff2804021ebfd0049fe3eea55c",
-      "download_count": 23,
+      "download_count": 51,
       "created_at": "2026-12-19T17:42:14Z",
       "updated_at": "2026-12-19T17:42:15Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-unknown-freebsd.tar.gz.sha256"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 5434929,
       "digest": "sha256:8bff47a7f67f38cd540eb2de91e7a9664b23653de6721484e248e86aa948a0b0",
-      "download_count": 5920,
+      "download_count": 8097,
       "created_at": "2026-12-19T17:42:14Z",
       "updated_at": "2026-12-19T17:42:15Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-unknown-linux-gnu.tar.gz"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:39f3b83fc0cd8427d8494a3c061851ca10451f5e5f5e166ef755614e93b3c248",
-      "download_count": 404,
+      "download_count": 705,
       "created_at": "2026-12-19T17:42:14Z",
       "updated_at": "2026-12-19T17:42:15Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-unknown-linux-gnu.tar.gz.sha256"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 5508383,
       "digest": "sha256:e37c84a07c3ed34da273934c2474380ddac1f1c67a6593051e8a938b04e3e168",
-      "download_count": 19872,
+      "download_count": 26633,
       "created_at": "2026-12-19T17:42:15Z",
       "updated_at": "2026-12-19T17:42:16Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-unknown-linux-musl.tar.gz"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:c47ed93e23e6b8e6be1ccab0f5854ecccb35a7865e4d4da7223459628460d6cb",
-      "download_count": 1973,
+      "download_count": 2447,
       "created_at": "2026-12-19T17:42:15Z",
       "updated_at": "2026-12-19T17:42:15Z",
       "browser_download_url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-unknown-linux-musl.tar.gz.sha256"
