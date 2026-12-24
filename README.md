@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 61,352 · **Forks**: 2,837 · **Open issues**: 2,753 · **Contributors**: 682
+- **Stars**: 61,372 · **Forks**: 2,829 · **Open issues**: 2,753 · **Contributors**: 682
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 2 | 47 | 34 | 5 | 5 | 59 |
-| last60d | 2026-10-24 | 2 | 82 | 47 | 12 | 11 | 116 |
-| 90d | 2026-09-24 | 3 | 118 | 59 | 15 | 18 | 171 |
-| last180d | 2026-06-26 | 4 | 198 | 85 | 34 | 37 | 277 |
-| 360d | 2025-12-28 | 7 | 332 | 124 | 81 | 76 | 522 |
-| last720d | 2025-01-02 | 12 | 590 | 162 | 203 | 221 | 987 |
+| 30d | 2026-11-24 | 2 | 46 | 33 | 5 | 5 | 59 |
+| last60d | 2026-10-25 | 2 | 81 | 47 | 12 | 11 | 116 |
+| 90d | 2026-09-25 | 3 | 118 | 59 | 15 | 18 | 171 |
+| last180d | 2026-06-27 | 4 | 197 | 85 | 33 | 37 | 277 |
+| 360d | 2025-12-29 | 7 | 331 | 124 | 81 | 75 | 522 |
+| last720d | 2025-01-03 | 12 | 590 | 162 | 203 | 220 | 985 |
 
 ## Release assets
 
@@ -106,7 +106,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **180** distros on [repology.org](https://repology.org/project/starship). **23** are ✅ on the latest upstream release, **139** are ⚠️ on an older version.
+Reported by **181** distros on [repology.org](https://repology.org/project/starship). **24** are ✅ on the latest upstream release, **138** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -115,7 +115,7 @@ Reported by **180** distros on [repology.org](https://repology.org/project/stars
 | Debian 13 | `1.22.1` | ⚠️ outdated |
 | Ubuntu 26.04 LTS | `1.22.1` | ⚠️ outdated |
 | Arch | `1.28.1` | ✅ latest |
-| Homebrew | `1.28.1` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
 | Nix unstable | `1.28.0` | ⚠️ outdated |
 | Void | `1.28.0` | ⚠️ outdated |
 | Alpine edge | `1.27.0` | ⚠️ outdated |
@@ -130,4 +130,4 @@ Install metadata for starship lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:36:28Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:45:17Z._
