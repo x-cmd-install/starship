@@ -14,13 +14,13 @@ x install starship
 
 ## Code insight
 
-Total: **56,110** lines of code across **291** files in the top 5 languages.
+Total: **56,691** lines of code across **292** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 49,952 | 1,161 | 6,590 | 263 |
+| Rust | 50,529 | 1,167 | 6,663 | 264 |
 | Json | 2,564 | 0 | 0 | 2 |
-| Toml | 2,237 | 33 | 560 | 17 |
+| Toml | 2,241 | 33 | 560 | 17 |
 | Sh | 644 | 82 | 129 | 5 |
 | PowerShell | 273 | 56 | 52 | 4 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.28.1` (2026-12-19)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-25
 - **Assets in release**: 34
 
 ## Popularity
 
-- **Stars**: 61,387 · **Forks**: 2,828 · **Open issues**: 2,753 · **Contributors**: 682
+- **Stars**: 61,410 · **Forks**: 2,825 · **Open issues**: 2,753 · **Contributors**: 683
 
 ## Totals (cumulative)
 
-- **Releases**: 144 · **Merged PRs**: 3364 · **Open PRs**: 275 · **Closed issues**: 1961 · **Open issues**: 792 · **Commits**: 4591
+- **Releases**: 144 · **Merged PRs**: 3370 · **Open PRs**: 268 · **Closed issues**: 1966 · **Open issues**: 787 · **Commits**: 4597
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 2 | 46 | 34 | 5 | 5 | 60 |
-| last60d | 2026-10-26 | 2 | 78 | 48 | 11 | 11 | 117 |
-| 90d | 2026-09-26 | 3 | 119 | 61 | 15 | 18 | 172 |
-| last180d | 2026-06-28 | 4 | 197 | 87 | 32 | 37 | 278 |
-| 360d | 2025-12-30 | 7 | 330 | 126 | 80 | 74 | 523 |
-| last720d | 2025-01-04 | 12 | 591 | 163 | 202 | 219 | 984 |
+| 30d | 2026-11-26 | 2 | 51 | 31 | 5 | 5 | 66 |
+| last60d | 2026-10-27 | 2 | 84 | 45 | 11 | 10 | 123 |
+| 90d | 2026-09-27 | 3 | 123 | 59 | 14 | 17 | 178 |
+| last180d | 2026-06-29 | 3 | 203 | 84 | 31 | 36 | 284 |
+| 360d | 2025-12-31 | 6 | 334 | 123 | 81 | 73 | 529 |
+| last720d | 2025-01-05 | 12 | 595 | 157 | 203 | 215 | 990 |
 
 ## Release assets
 
@@ -113,4 +113,4 @@ Install metadata for starship lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:03:53Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:44:17Z._
