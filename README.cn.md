@@ -43,27 +43,27 @@ x install starship
 ## 发布
 
 - **最新版本**: `v1.28.1` (2026-12-19)
-- **最近提交**: 2026-12-27
+- **最近提交**: 2026-12-28
 - **Release 含资产**: 34 个
 
 ## 流行度
 
-- **Star**: 61,450 · **Fork**: 2,832 · **开放 issue**: 2,757 · **贡献者**: 684
+- **Star**: 61,475 · **Fork**: 2,832 · **开放 issue**: 2,757 · **贡献者**: 684
 
 ## 累计统计
 
-- **发布数**: 144 · **已合并 PR**: 3380 · **开放 PR**: 264 · **已关闭 issue**: 1969 · **开放 issue**: 788 · **提交数**: 4607
+- **发布数**: 144 · **已合并 PR**: 3389 · **开放 PR**: 269 · **已关闭 issue**: 1969 · **开放 issue**: 788 · **提交数**: 4617
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 2 | 58 | 30 | 4 | 9 | 67 |
-| last60d | 2026-10-29 | 2 | 90 | 44 | 11 | 13 | 126 |
-| 90d | 2026-09-29 | 3 | 130 | 57 | 15 | 20 | 184 |
-| last180d | 2026-07-01 | 3 | 212 | 83 | 32 | 38 | 285 |
-| 360d | 2026-01-02 | 6 | 342 | 121 | 82 | 76 | 523 |
-| last720d | 2025-01-07 | 12 | 603 | 152 | 203 | 218 | 996 |
+| 30d | 2026-11-29 | 2 | 65 | 35 | 4 | 9 | 77 |
+| last60d | 2026-10-30 | 2 | 99 | 48 | 11 | 13 | 136 |
+| 90d | 2026-09-30 | 3 | 139 | 62 | 15 | 20 | 194 |
+| last180d | 2026-07-02 | 3 | 221 | 87 | 32 | 38 | 295 |
+| 360d | 2026-01-03 | 6 | 350 | 126 | 82 | 76 | 533 |
+| last720d | 2025-01-08 | 12 | 612 | 156 | 203 | 217 | 1004 |
 
 ## Release 资产
 
@@ -104,22 +104,6 @@ x install starship
 | [starship-x86_64-unknown-linux-musl.tar.gz](https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-unknown-linux-musl.tar.gz) | 5.3 MiB | `native/linux/x64/musl` |
 | [starship-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-unknown-linux-musl.tar.gz.sha256) | 65 B | `native/linux/x64/musl` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/starship) 上共有 **180** 个发行版报告此项目。**47** 个 ✅ 已是最新上游版本，**113** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `1.28.0` | 🪦 legacy |
-| Debian 13 | `1.22.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.22.1` | ⚠️ outdated |
-| Arch | `1.28.1` | ✅ latest |
-| Homebrew | `1.28.1` | ✅ latest |
-| Nix unstable | `1.28.1` | ✅ latest |
-| Void | `1.28.0` | ⚠️ outdated |
-| Alpine edge | `1.27.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.28.0` | ⚠️ outdated |
-
 ## 改进这些数据
 
 starship 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `starship` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -129,4 +113,4 @@ starship 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261228.yml` · 2026-12-28T07:32:22Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T07:54:42Z._
